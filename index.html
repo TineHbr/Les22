@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Verplichte metatags -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Bootstrap-CSS -->
+<link
+href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet"
+integrity="sha384-GLhlTQ8iRABdZLl6O3oVMWSktQOp6b7In1Zl3/Jr59b6EGGoI1aFkw7cmDA6j6gD"
+crossorigin="anonymous">
+<!--style overschrijven door eigen css-->
+<link rel="stylesheet" type="text/css" href="stijl.css">
+<title>Home</title>
+</head>
+<body>
+    <header>
+        <!--navbar: basis; *expand-lg:uitgebreid >=992px; *dark bg-dark: donker kleurenschema (wit op zwart)-->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark"> <!-- -->
+        <div class="container-fluid"> <!--heeft een breedte van 100% op alle breekpunten -->
+        <!--href="#" # betekent: “blijven op dezelfde pagina” (tijdelijke link)-->
+            <a class="navbar-brand" href="index.html">ME-Website</a>
+        <!--klikbare knop - hamburger icoon voor <992px 
+            bs-toggle: collapse : deze knop moet iets open-/dichtklappen
+            bs-tarrget: 'dit' moet je dichtklappen 'navbarNav'
+            ARIA = Accessible Rich Internet Applications - hulpmiddel voor screenreaders
+                controls: zegt welk element deze knop bestuurt
+                expanded: zegt of het element open of dicht is
+                label: beschrijving tekst-->
+        <button
+        class="navbar-toggler" 
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+        aria-controls="navbarNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation">
+        <!--hamburger icoon i icoon afbeelding binnen de knop-->
+        <span class="navbar-toggler-icon"></span>
+        </button>
+        <!--active: visueel, daar ben je in -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+            <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link" href="overmij.html">Over mij</a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+            </ul>
+        </div>
+        </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container-sm">
+        <p>Welkom! Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+        Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,
+        when an unknown printer took a galley of type and scrambled it to make a type specimen book.
+        It has survived not only five centuries, but also the leap into electronic typesetting,
+        remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset 
+        sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like
+        Aldus PageMaker including versions of Lorem Ipsum. </p>
+        </div>
+        
+        <div class="container-sm"><!--100% bij scherm < 576px-->
+            <div class="row row-cols-3"><!--3 kolommen in 1 rij-->
+                <div class="col">
+                    <img src="afbeeldingen/bloem1.png" class="img-fluid">
+                </div>
+                <div class="col">
+                    <img src="afbeeldingen/bloem2.png" class="img-fluid">
+                </div>
+                <div class="col">
+                    <img src="afbeeldingen/bloem3.png" class="img-fluid">
+                </div>
+                <div class="col">
+                    <img src="afbeeldingen/bloem4.png" class="img-fluid">
+                </div>
+                <div class="col">
+                    <img src="afbeeldingen/bloem5.png" class="img-fluid">
+                </div>
+                <div class="col">
+                    <img src="afbeeldingen/bloem6.png" class="img-fluid">
+                </div>
+                <div class="col">
+                    <img src="afbeeldingen/bloem7.png" class="img-fluid">
+                </div>
+                <div class="col">
+                    <img src="afbeeldingen/bloem8.png" class="img-fluid">
+                </div>
+                <div class="col">
+                    <img src="afbeeldingen/bloem9.png" class="img-fluid">
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Lorem Ipsum</p>
+    </footer>
+
+<!-- Bootstrap-JavaScript-->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"
+integrity=
+"sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN"
+crossorigin="anonymous"></script>
+</script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+/* overschrijft Bootstrap achtergrondkleur van body */
+body{
+    background-color:darkcyan;
+}
+
+/* Footer minimaal 200px hoog en gecentreerde tekst */
+footer {
+    min-height: 200px;
+    background-color: rgb(107, 240, 240);
+    color: darkblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+form input,
+form textarea {
+    display: block;       /* veld op eigen regel */
+    margin-bottom: 10px;  /* ruimte tussen velden */
+    width: 100%;          /* vult container */
+}
